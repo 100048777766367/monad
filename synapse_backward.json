@@ -1,35 +1,14 @@
 {
-    "reply_timestamp": 1798204315,
-    "processed_at": 1798204315.505099,
+    "reply_timestamp": 1798237937,
+    "processed_at": 1798237937.6284556,
     "gradients_for_sensory": [
-        0.0018,
+        0.0011,
         -0.0016
     ],
     "active_tentacles": [
-        "retina",
-        "cochlea",
-        "tactile",
         "olfactory"
     ],
     "super_xor_masks": {
-        "retina": [
-            62345.3357,
-            15026.7646,
-            38419.3565,
-            36150.5982
-        ],
-        "cochlea": [
-            24067.2222,
-            8929.8799,
-            25123.176,
-            13248.4776
-        ],
-        "tactile": [
-            49734.3256,
-            33111.5513,
-            39793.9418,
-            17282.7963
-        ],
         "olfactory": [
             29592.8282,
             7371.1707,
@@ -37,5 +16,5 @@
             13406.3316
         ]
     },
-    "quantum_cid": "370ebe0dbfe093a5e1dec851516ba7fa70c4b806df2273ef391f92bda6c19ccb4fde270cf045ca1cf97fdade14233d1f34d6993cdb3a17b028761b834c0bfd03"
+    "quantum_cid": "23601db362e8613158fda9ac6d2bfa672cb18c3406abae14113e257ae57e19a4f7e999a17c6ce34eb754f8faf2d1d6e453d5c4b601033d6b7533338dddccdb1b"
 }
